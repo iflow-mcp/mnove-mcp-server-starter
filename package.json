@@ -1,5 +1,5 @@
 {
-  "name": "mcp-starter",
+  "name": "@iflow-mcp/mnove-mcp-starter",
   "version": "0.1.0",
   "author": "mnove",
   "keywords": [
@@ -32,7 +32,7 @@
   "module": "./dist/server.js",
   "types": "./dist/server.d.ts",
   "bin": {
-    "mcp": "./dist/server.js"
+    "iflow-mcp_mnove-mcp-starter": "./dist/server.js"
   },
   "files": [
     "dist"
